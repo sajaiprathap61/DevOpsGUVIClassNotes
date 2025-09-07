@@ -1,0 +1,66 @@
+270724
+
+Hardware -> kernel -> os
+
+OS:
+Process management
+memory management
+file system management
+Device management
+user interface
+
+OS starts -> boot process (kernel and basic program will start to work) -> 
+Kernel -> core component of the operating system. (middleware for hardware and software)
+System calls -> auto start (antivirus)
+Hypervoiser software -> help to create multiple virtual machine. (work station(VMware), virtual box(oracle))
+
+GUI -> windows, macOS, some version of ubuntu
+CLI -> Linux, Red hat, Ubuntu
+
+Why windows is not used for the deployment? 
+Windows is entirely for user interaction. In windows there are some pre installed software which are not required like paint, etc.... It takes unnecessary memory. Memory increases, cost increases.
+
+
+
+#LINUX COMMANDS:
+
+ssh -i <filename.pem> name@ip
+
+#Install software commands: (package management tool)
+Ubuntu -> apt-get -> apt-get install apache2 -> apt-get install <package name>
+RedHat -> yum
+
+cat /etc/passwd -> all user data. cat-> content
+useradd -m -s /bin/bash <username> -> adds new user
+	-m -> to tell the Linux to create a directory /home/<username>/ (owned by the <username>)
+
+	-s -> shell by default if -s is not given.
+		bash, ash, dash other things. (kind of a theme)
+
+~ -> in the home directory.
+
+* If -m is not used, in the /home path the user directory will not be created.
+* user1 cannot do anything in the user2. user1 will have all the access to his directory alone.
+* 
+
+sudo su - <username> -> switch user
+
+#EDITOR:
+
+nano, vi, vim -> editors
+
+nano test.txt -> command to open the editor with the filename.
+control+o -> save the file
+cat test.txt -> content in the file.
+
+
+
+
+
+
+
+
+
+
+
+

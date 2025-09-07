@@ -1,0 +1,13 @@
+Terraform Class
+
+terraform init
+terraform plan
+terraform apply
+terraform apply -auto-approve - auto approve and apply the terraform
+terraform fmt ->  format the code
+terraform validate -> Validates if we have correct syntax.
+terraform state list
+terraform show
+terraform destroy
+terraform destroy -auto-approve
+terraform output

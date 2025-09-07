@@ -1,0 +1,97 @@
+(Task-4) Bash Scripting Tasks: 
+
+#!/bin/bash
+
+# URL to check
+URL="https://guvi.in"
+
+# Send a HEAD request to the URL and capture the HTTP status code
+http_status=$(curl -o /dev/null -s -w "%{http_code}" "$URL")
+
+# Print the HTTP status code
+echo "HTTP Status Code: $http_status"
+
+# Print success or failure message based on the status code
+case $http_status in
+    200)
+        echo "Success: The website is reachable."
+        ;;
+    400)
+        echo "Failure: Bad Request."
+        ;;
+    401)
+        echo "Failure: Unauthorized."
+        ;;
+    403)
+        echo "Failure: Forbidden."
+        ;;
+    404)
+        echo "Failure: Not Found."
+        ;;
+    500)
+        echo "Failure: Internal Server Error."
+        ;;
+    502)
+        echo "Failure: Bad Gateway."
+        ;;
+    503)
+        echo "Failure: Service Unavailable."
+        ;;
+    *)
+        echo "Failure: An unexpected error occurred. HTTP Status Code: $http_status"
+        ;;
+esac
+
+EXPLANATION:
+
+This line uses the curl command to perform an HTTP request and capture the status code:
+
+* curl is a command-line tool for transferring data with URLs.
+* -o /dev/null tells curl to discard the output (i.e., not save the body of the response).
+* -s makes curl operate in "silent" mode, which suppresses progress and error messages.
+* -w "%{http_code}" specifies a format string to output only the HTTP status code of the response.
+* "$URL" is the variable containing the URL to check.
+* The result, which is the HTTP status code, is stored in the http_status variable.
+
+
+----------------------------------------------------------------------------------------------------------
+
+#!/bin/bash
+
+# File to process
+FILE="yourfile.txt"
+
+# Use sed to perform the replacement
+sed -i '5,$ { /welcome/ s/give/learning/g }' "$FILE"
+
+EXPLANATION:
+
+sed:
+
+sed is a stream editor used for parsing and transforming text.
+-i:
+
+This option tells sed to edit the file in place. Without -i, sed would only output the result to the standard output (usually the terminal) without modifying the file.
+'5,$ { /welcome/ s/give/learning/g }':
+
+This is the script that sed uses to perform the text substitution.
+5,$:
+
+This specifies the range of lines to which the script should be applied. 5,$ means "from line 5 to the end of the file."
+5 is the starting line number.
+$ denotes the last line of the file.
+{ ... }:
+
+The curly braces { ... } group commands to be applied within the specified range of lines.
+/welcome/:
+
+This is a pattern match. sed will only apply the following substitution command to lines that contain the string welcome.
+s/give/learning/g:
+
+s stands for substitution.
+give is the string to be replaced.
+learning is the string to replace give with.
+g means "global," so it replaces all occurrences of give with learning on each line that matches the pattern welcome.
+"$FILE":
+
+This specifies the file to be edited, where $FILE is a variable containing the file name.

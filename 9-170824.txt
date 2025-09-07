@@ -1,0 +1,87 @@
+9-17082024
+
+LOOPS:
+
+	* for loop:
+		^ Syntax: # for variable in _ _ _ 
+			 # do
+			 # done
+
+	* {..} -> give the range.
+			# for variable in {1..5}
+			# do
+			#	mkdir /home/ubuntu/dir_$varible
+			# done
+	* Cannot start a directory with number*
+		
+		# users = ""
+		# for var in users
+		# do
+		#  echo "adding user $var"
+		#  useradd -m -s /bin/bash $var
+		#  id $var -> gives the details
+		#  sleep 1 -> waits for 1 second
+		# done
+		
+
+while loop:
+	# count =1
+	# while [ $count -le 6 ]
+	# do
+	#	echo "hello"
+	#	count= $(( $count +1 )) -> it (()) shows that it is a arithmetic operation, $ says store in the 		variable
+	#	sleep 2
+	# done
+
+	* -lt -> less than
+
+Passing Arguments:
+
+	* ls -l => ls -> command, -l -> argument
+	# echo "first $1"
+	# echo "second $2"
+	# ./name.sh Naruto Minato
+	* result : first Naruto, second Minato
+
+Functions:
+
+	* Syntax -> function name() {} -> with or without function keyword it will work.
+		# hello_world() {
+		#	echo "hello world"
+		# }
+		# echo "Now the function line will get executed"
+		# hello_world
+	* -f -> to check the file
+	* -d -> to check the directory
+		# file_exist(){
+		#   if [ -f "$1" ]
+		#  then 
+		#	echo "file $1 exist"
+		#  else 	
+		#	echo "file $1 doesn't exist"
+		#  fi
+		#	}
+		#   file_exist <path> 
+		#   file_exist <path>
+
+ENVIRONMENT VARIABLE:	
+	* env -> show all the environment variables
+	* echo $SHELL, $PWD, $USER -> prints what is the env variable
+	* 
+
+PATH VARIABLE:
+	* We set path variable to make sure it is executed multiple places.
+	* In case of binary form we set up the path in env variable or else automatically it will set.
+	* Each time when we execute, the path variable tells where the original executable file is.
+	* with that we execute every thing in multiple places.
+
+PERSIST ENV VARIABLES:
+	* bashrc -> is where the variables are stored. exported variables 
+	* ls -la -> show the bashrc file which is in the root location
+	* export a = 10 in the bashrc file
+	# source .bashrc -> use the source to access the exported stored variables in the bashrc file.
+
+	* cd /etc/profile.d/ -> if we create the export variable here all the users can have access to this.
+	* If the system is rebooted have to declare source.
+	* Local file will have more access rather than outer file.
+	

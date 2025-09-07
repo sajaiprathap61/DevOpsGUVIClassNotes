@@ -1,0 +1,23 @@
+14-080924
+
+Docker is a containerization tool.
+
+Container:
+	* Hypervisor -> VMware workstation, oracle virtual box.
+	* Virtual machine.
+	* 
+
+Docker:
+	# docker run -d -p 80:80 wordpress -> run the container, -d -> run container in detach mode(run in background) (if -d is not passed it will start in front), -p ->  , 80:80 server port and container port(server port can be changed, container port decided by developer).
+	# docker ps -> shows the runnning container
+	# docker ps -a -> shows all the containers.
+	* docker hub -> download image for docker
+	# docker stop <name>
+	# docker rm <name> 
+	# docker rmi <imageid> 
+	* custom docker image -> base image + artifact. 
+	* How the docker image should be created we provide that in Dockerfile (script).
+	* FROM public base image, COPY src dest
+	
+		
+	

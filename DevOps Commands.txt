@@ -1,0 +1,288 @@
+DevOps Commands:
+
+@ SSH Login:
+
+	# ssh -i <keypair> ec2-user@<public ip>
+	# ssh -i <keypair> ubuntu@<public ip>
+	#
+------------------------------------------------------
+@ Linux Commands:
+
+	* File and Directory Commands
+		ls: List directory contents
+		cd: Change directory
+		pwd: Print working directory
+		mkdir: Make a new directory
+		rmdir: Remove an empty directory
+		rm: Remove files or directories
+		cp: Copy files or directories	
+		mv: Move or rename files or directories
+		touch: Create an empty file or update the timestamp of a file
+		cat: Concatenate and display file contents
+		more: View file contents one screen at a time
+		less: View file contents with backward navigation
+		head: Output the first part of files
+		tail: Output the last part of files	
+		find: Search for files in a directory hierarchy
+	* System Information Commands
+		uname: Display system information
+		top: Display dynamic real-time system information
+		htop: Interactive process viewer
+		ps: Report a snapshot of current processes
+		df: Display disk space usage
+		du: Estimate file and directory space usage
+		free: Display memory usage	
+		uptime: Show how long the system has been running
+	* User Management Commands
+		who: Show who is logged on
+		whoami: Display the current user ID
+		adduser: Create a new user
+		deluser: Remove a user
+		passwd: Change user password
+		su: Switch user
+		sudo: Execute a command as a different user (usually root)
+	* Networking Commands
+		ping: Check connectivity to a host
+		ifconfig: Configure network interfaces (deprecated, use ip)
+		ip: Show/manipulate routing, devices, policy routing, and tunnels
+		netstat: Network statistics (deprecated, use ss)
+		ss: Display socket statistics
+		curl: Transfer data from or to a server
+		wget: Retrieve files from the web
+	* Package Management Commands
+		apt-get: Package handling utility for Debian-based systems
+		yum: Package manager for RPM-based systems
+		dnf: Next-generation version of yum
+		pacman: Package manager for Arch Linux
+		System Control Commands
+		shutdown: Bring the system down
+		reboot: Restart the system
+		reboot: Restart the system
+		halt: Stop the system
+		kill: Terminate processes
+		killall: Kill processes by name
+		service: Control system services
+	* Disk Management Commands
+		mount: Mount a filesystem
+		umount: Unmount a filesystem
+		fsck: Check and repair a Linux filesystem
+		mkfs: Create a filesystem
+		Compression and Archiving Commands
+		tar: Archive files
+		gzip: Compress files
+		gunzip: Decompress files
+		zip: Package and compress (zip format)
+		unzip: Extract compressed zip files
+	* Search Commands
+		grep: Search text using patterns
+		locate: Find files by name
+		find: Search for files in a directory hierarchy
+		Text Processing Commands
+		awk: Pattern scanning and processing language
+		sed: Stream editor for filtering and transforming text
+		sort: Sort lines of text files
+		uniq: Report or omit repeated lines
+		cut: Remove sections from each line of files
+
+------------------------------------------------------
+@ DevOps amazon ec2 and ubuntu required commands:
+
+	* Amazon Linux Commands (Using yum)
+		yum update: Update package index and installed packages
+		yum install package-name: Install a package
+		yum remove package-name: Remove a package
+		yum search package-name: Search for a package
+		yum list installed: List installed packages
+		systemctl start service-name: Start a service
+		systemctl stop service-name: Stop a service
+		systemctl enable service-name: Enable a service to start on boot
+		systemctl status service-name: Check service status
+		hostname -I: Check IP address
+		ip addr show: Check network configuration
+	* Ubuntu Commands (Using apt)
+		apt update: Update package index
+		apt upgrade: Upgrade installed packages
+		apt install package-name: Install a package
+		apt remove package-name: Remove a package
+		apt search package-name: Search for a package
+		dpkg --get-selections | grep -v deinstall: List installed packages
+		systemctl start service-name: Start a service
+		systemctl stop service-name: Stop a service
+		systemctl enable service-name: Enable a service to start on boot
+		systemctl status service-name: Check service status
+		hostname -I: Check IP address
+		ip addr show: Check network configuration
+	* General Commands for Both
+		cp source-file destination-file: Copy a file
+		mv source-file destination-file: Move or rename a file
+		rm file-name: Remove a file
+		adduser username: Add a user
+		deluser username: Delete a user
+		iptables -A INPUT -p tcp --dport port-number -j ACCEPT: Open a port in the firewall (Amazon Linux)
+		ufw allow port-number: Open a port in the firewall (Ubuntu)
+		journalctl -xe: View system logs
+		top: Monitor resource usage
+		git clone repository-url: Clone a Git repository
+		sudo docker run image-name: Run a Docker container
+
+------------------------------------------------------
+@ Git:
+
+	git init: Initialize a new Git repository
+	git clone repository-url: Clone a remote repository to your local machine
+	git status: Show the working directory status
+	git add file-name: Stage a file for commit
+	git add .: Stage all changes in the current directory
+	git commit -m "message": Commit staged changes with a message
+	git log: Show the commit history
+	git diff: Show changes between commits or working directory and staging area
+	git branch: List, create, or delete branches
+	git checkout branch-name: Switch to a different branch
+	git merge branch-name: Merge a branch into the current branch
+	git pull: Fetch changes from a remote repository and merge them
+	git push: Push local changes to a remote repository
+	git remote -v: Show remote repository URLs
+	git fetch: Download changes from a remote repository without merging
+	git reset --hard commit-id: Reset the working directory and index to a specific commit
+	git stash: Temporarily save changes without committing
+	git stash pop: Apply stashed changes and remove them from the stash
+	git tag: List tags or create a new tag
+	git cherry-pick commit-id: Apply changes from a specific commit to the current branch
+	git rebase branch-name: Reapply commits on top of another base tip
+	git show commit-id: Show details of a specific commit
+	git blame file-name: Show what revision and author last modified each line of a file
+	git config --global user.name "Your Name": Set the global username for commits
+	git config --global user.email "you@example.com": Set the global email for commits
+			
+
+------------------------------------------------------
+@ Docker Commands
+
+	docker --version: Show the Docker version installed
+	docker pull image-name: Download an image from Docker Hub
+	docker images: List all downloaded images
+	docker rmi image-name: Remove an image
+	docker run image-name: Run a container from an image
+	docker run -d image-name: Run a container in detached mode
+	docker run -it image-name: Run a container interactively
+	docker ps: List running containers
+	docker ps -a: List all containers (including stopped ones)
+	docker stop container-id: Stop a running container
+	docker start container-id: Start a stopped container
+	docker restart container-id: Restart a container
+	docker exec -it container-id bash: Open a bash shell in a running container
+	docker logs container-id: View the logs of a container
+	docker build -t image-name .: Build an image from a Dockerfile in the current directory
+	docker commit container-id new-image-name: Create a new image from a container's changes
+	docker network ls: List all Docker networks
+	docker volume ls: List all Docker volumes
+	docker rm container-id: Remove a stopped container
+	docker rmi image-name: Remove an image
+	docker tag image-name new-image-name: Tag an image with a new name
+	docker save -o file-name.tar image-name: Save an image to a tar file
+	docker load -i file-name.tar: Load an image from a tar file
+
+------------------------------------------------------
+@ Docker Compose Commands
+
+	docker-compose --version: Show the Docker Compose version installed
+	docker-compose up: Start services defined in a docker-compose.yml file
+	docker-compose up -d: Start services in detached mode
+	docker-compose down: Stop and remove services, networks, and volumes defined in the docker-compose.yml file
+	docker-compose build: Build or rebuild services
+	docker-compose logs: View logs for services
+	docker-compose exec service-name command: Execute a command in a running service container
+	docker-compose ps: List containers managed by the current Compose project
+	docker-compose stop: Stop running services without removing them
+	docker-compose start: Start stopped services
+	docker-compose restart: Restart services
+	docker-compose rm: Remove stopped service containers
+	docker-compose pull: Pull service images from a registry
+	docker-compose push: Push service images to a registry
+	docker-compose config: Validate and view the Compose file
+	docker-compose scale service-name=num: Scale a service to a specific number of containers (deprecated in newer versions; use docker-compose up --scale)
+	docker-compose run service-name: Run a one-off command for a service
+	docker-compose version: Show the version information of the Compose file and service
+
+------------------------------------------------------
+@ Build Tools:
+
+	1. Maven
+	Maven is a build automation tool primarily for Java projects.
+
+		Key Commands
+			mvn clean: Remove the target directory and clean the project.
+			mvn compile: Compile the source code of the project.
+			mvn test: Run tests for the project.
+			mvn package: Package the compiled code into a JAR or WAR file.
+			mvn install: Install the package into the local repository.
+			mvn deploy: Deploy the built package to a remote repository.
+	2. Gradle
+	Gradle is a flexible build automation tool that can be used for Java and other languages.
+	
+		Key Commands
+			gradle clean: Remove build artifacts.
+			gradle build: Compile, test, and package the project.
+			gradle test: Run tests for the project.
+			gradle assemble: Assemble the outputs of the project without running tests.
+			gradle publish: Publish the project artifacts to a repository.
+
+	3. Ant
+	Apache Ant is a Java-based build tool.
+
+		Key Commands
+			ant clean: Clean the build directory.
+			ant compile: Compile the Java source files.
+			ant test: Run tests.
+			ant jar: Create a JAR file from compiled classes.
+			ant deploy: Deploy the application.
+
+	4. Make
+	Make is a build automation tool commonly used in C/C++ projects.
+
+		Key Commands	
+			make: Build the project as specified in the Makefile.
+			make clean: Remove build artifacts.
+			make install: Install the built application.
+			make test: Run tests.
+
+	5. npm
+	npm (Node Package Manager) is used for JavaScript projects.
+
+		Key Commands
+			npm install: Install dependencies defined in package.json.
+			npm run build: Run the build script defined in package.json.
+			npm test: Run tests defined in package.json.
+			npm update: Update dependencies to the latest version.
+
+	6. pip
+	pip is the package installer for Python.
+
+		Key Commands
+			pip install package-name: Install a package.
+			pip uninstall package-name: Uninstall a package.
+			pip list: List installed packages.
+			pip freeze > requirements.txt: Export installed packages to a requirements.txt file.
+			pip install -r requirements.txt: Install packages from a requirements.txt file.
+
+	8. Helm
+	Helm is a package manager for Kubernetes.
+
+		Key Commands
+			helm install release-name chart-name: Install a Helm chart.
+			helm upgrade release-name chart-name: Upgrade a release to a new version of a chart.
+			helm rollback release-name: Rollback to a previous release version.
+			helm list: List all installed releases.
+
+	9. Terraform
+	Terraform is an infrastructure as code tool.
+
+		Key Commands
+			terraform init: Initialize a Terraform configuration.
+			terraform plan: Show the changes required to reach the desired state.
+			terraform apply: Apply the changes required to reach the desired state.
+			terraform destroy: Destroy the infrastructure managed by Terraform.
+
+
+
+		

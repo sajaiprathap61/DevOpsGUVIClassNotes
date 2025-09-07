@@ -1,0 +1,16 @@
+Build Tools and required commands: 
+
+	* Maven -> java
+		# apt-get update
+		# apt-get install maven -y
+		# mvn install -> build
+
+	* npm -> Java script
+		# apt-get update
+		# apt-get install npm
+		# npm install -> required before build
+		# npm run build -> build
+
+	* pip -> python
+		# apt-get install python3-pip
+		# pip3 install -r requirement.txt -> build

@@ -1,0 +1,64 @@
+10-180824
+
+Popular webservers:
+
+	* apache
+	* nginx
+
+	# apt-get update
+	# apt-get install apache2 -> to install apache
+	# apt-get install unzip
+	# wget -p /root/tmp -> download the particular file on the Linux machine
+	# unzip <path.zip> -> 
+	* /var/www/html -> default place to keep the curl for apache.
+
+SERVE A WEBPAGE IN AWS:
+
+		# #!/bin/bash
+		# sudo su apt-get update
+		# sudo apt-get install apache2 unzip -y >> /dev/null -> will not show this process, -y while executing the script it will ask for a y/n to give the y approve automation we give -y.
+		#
+		# sudo mkdir -p /root/tmp -> -p ignores if the directory is already created.
+		#
+		# wget -p /root/tmp <websitecurl> 
+		#
+		# unzip <path.zip> >> /dev/null -> if we dont want to display the background process /dev/null we can use.
+		#
+		# sudo cp -r <current path>/<unzipped folder>/* /var/www/html/ -> copy all the content in the folder, -r 		recursive copy all the files, if -r is not there only the 1st file will be copied.
+
+		# rm -rf /root/tmp
+		#
+		# sudo service apache2 status -> if apache is running are not
+		# 
+		# ls /var/www/html
+		# 
+		# echo "script execution done"
+
+	* Tooplate -> website to get html template/website
+
+GIT/GITHUB:
+
+	* Git -> 
+	* GitHub -> 
+	* local Repo(Git Bash) ---> Remote Repo(GitHub)
+	* Git Commands:
+		* Working copy -> stagging(# git add <filename>) -> git commit -> local repo -> push -> gitHub
+		
+
+		# git status -> status of the git
+
+		# git init -> Initialize the Repository, Creates a .git file where all the info will be stored, only once, default branch name is master.
+		# git add <filename> -> add the file to the stagging area.
+		# git add . -> . represents adds all the file.
+		# git commit -m "some message related to the commit" -> 
+		# git config --global user.name "sajai" -> setting the user name to commit.
+		# git config --global user.email "sajai@gmail.com" -> setting the email.
+		# git branch -M main -> change branch.
+		# git remote add origin <ssh> 
+		# ssh-keygen -> auth for push to GitHub. Setting->ssh->add public key.
+		# git push -u origin main
+		# git clone < >
+		# git log -> shows the commits of the particular machine
+		# 
+
+	* settings-> collaborators->add GitHub user name-> 

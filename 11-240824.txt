@@ -1,0 +1,18 @@
+11-240824
+
+GIT:
+
+	* git branch -> display current branch
+	* git branch <branch name> -> 
+	* git checkout <branch name> -> switch to different branch
+	* git status -> 
+	* git log -> 
+	* git add -> adds the files to commit.
+	* git commit -a -m "" -> -a add all the files and -m message for commit.
+	* git merge <feature1> -> merges the sub branch to the main branch.
+	* git log --oneline -> prints the log in a one line format.
+	* git push origin main -> push all the commits to remote.
+	* git merge -> 
+	* git branch -d <branch name> -> 
+	* git add . -> adds all the local files.
+	

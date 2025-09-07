@@ -1,0 +1,61 @@
+280724
+
+ls -l -> List 
+
+Three type of access:
+READ 	= 4 	---(user) ---(group) ---(other) rw_(6) r__(4) r__(4)
+WRITE	= 2
+EXECUTE 	= 1
+
+chown <user> <file> ->  change owner
+chgrp <group name> <file name> -> change group / assign group to file
+chmod <permission> <file name> -> change permission (664)
+groupadd <group name> -> create group
+cat /etc/group -> show groups
+adduser <user name> <group name> -> add user to group
+
+
+TASK:
+create a file 
+file name = guvi.txt in root user
+create user
+user name = edgar
+edgar should have all the permissions rwx rw_ r__
+owner of file edgar
+
+From metor:
+Task: create user name: edgar 
+create the file with root user name of file is guvi.txt and owner of the file change it t0 edgar with permission as rwx rw- r--
+
+VIM:
+i -> insert
+write something
+press esc:wq -> exit editor, write and quit
+
+{vim guvi.txt
+i
+write
+esc:wq}
+
+#SINGLE AND DOUBLE REDIRECTOR: 
+ls -l > output.txt -> this creates a file and provides the list in text format.
+echo "hello world" > output.txt -> writes the code in the output.txt by replacing.
+(> replaces the existing content) (>> appends the content with existing things)
+
+#PIPE -> | (using pipe we can add extra filters)
+cat <file name> | grep <keyword> -> filters the keyword present in the line.(gives the line where the word is mentioned)
+cat <file name> | grep <"sentence"> -> 
+grep <keyword> <file name> -> 
+wc <file name> -> give the word count
+wc -l <file name> -> line count
+cat <file name> | wc -l -> gives the line count of the file.
+
+
+cp source destination 
+cp <file name> <path>
+
+mv <old file name> <new file name> -> change file name -> mv -> move
+mv <file name> <path> -> to move the file to different directory.
+
+
+

@@ -1,0 +1,52 @@
+17-210924
+
+Docker Networking:
+
+	* Docker creates "virtual network interface" acts as a Gateway between the server and container.
+	* This type of networking is Bridge networking 
+	* Host machine cannot communicate directly with container. the communication has to go with the virtual network interface (Gateway).
+	# ip address show -> shows the ip details of the server.
+	# docker run -d nginx -> creates the container
+	* Different types of networking.
+	# docker exec -it <ip> /bin/bash -> connect to a container./
+	* bridge, host, overlay -> type of networking.
+	# docker run -d --name payment --network=<networkname> nginx -> creates a container with a specified network.
+	* If we want to isolate a container we have to create a separate virtual network interface to connect to that particular container.
+		by this other containers cannot communicate with this container.
+		# docker network create <bridge network name>
+		# docker network ls
+		# docker run -d --name <name for container> --network = <bridge network name>
+
+Docker Swarm:
+
+	* other name for host server is node.
+	* Docker manager node, worker node.
+	* Orchestration -> Management 
+	* Good practise: Docker manager should be empty of containers. Worker node should have the containers.
+	* If one docker worker node goes down the docker swarm will automatically 
+	# docker stop $(docker ps -a -q)
+	# docker rm $(docker ps -a -q)
+	# docker swarm init --advertise-addr <private server Manager ip> -> initialize the docker manager.
+	* port for docker swarm 2377
+	* Open the connection in security groups in AWS to allow the docker swarm manager to access by other docker worker nodes.
+	# docker node ls -> show all the worker node
+	# docker service create --name "servicename" -p <port> <image-name nginx>
+	# docker service ls -> shows all the started service
+	# docker service ps <service name> -> shows the 
+	# docker node ls
+	# docker node update --availability drain <private ip> -> change the status of node to drain
+	# docker service ps <service name> -> shows 
+	# docker swarm leave -> to leave the docker team.
+
+Docker health check:
+
+	* <url>/health/check -> add endpoints which shows the 200 response
+	
+Docker Best Practise:
+	
+kaniko:
+
+	
+	
+	
+	

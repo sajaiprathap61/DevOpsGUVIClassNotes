@@ -1,0 +1,23 @@
+14/12/2024
+
+Terraform:
+
+	* IAC - Infrastructure as Code.
+	* Terraform -> Hashicorp freemium -> IBM
+	* Rivals -> Ansible (RedHat),  
+	* Terraform is mainly used for cloud and Ansible for On premises (Office)
+	* Tools required: Terraform, AWS CLI -> AWS configure command
+	* Laptop -> Script -> AWS
+	* Steps: 
+		1. Install terraform tool on laptop
+		2. Install AWS CLI Tool on laptop
+		3. Credentials -> Create user from IAM
+		4. Write the script
+		5. Terraform commands
+	* Scripting in terraform:
+		* main.tf -> file name and extension
+
+		# terraform init -> initialize the repo
+		# terraform plan -> Tells you the plan
+		# terraform apply -> 
+		# terraform destroy -> To destroy

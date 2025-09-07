@@ -1,0 +1,21 @@
+18-220924
+
+JENKINS:
+	* Tt is open tool.
+	* CI/CD.
+	* Dev -> GitHub -> build -> store the artifact -> docker build -> docker push -> deploy -> test. (flow of the deployment)
+	* We are going to automate the above steps.
+	* Jenkin provides automation for all the above steps.
+	
+Install Jenkins:
+	* Install Jenkins on a EC2 server in AWS.
+	* Jenkins runs on 8080 port by default.
+	* Jenkins is a application which was build by JAVA. So we need java JDK.
+	# apt-get install openjdk-11-jdk -y -> installing the java jdk version 11.
+	* Keeping a separate Jenkins server is best practise. cause java project might have a different jdk version running in the same server and Jenkins might be different jdk .
+	# service Jenkins status -> check the status of the Jenkins.
+	* After installing the jenkins. add inbound traffic. open the ip in browser with port 8080. create the password. Custom Jenkins, install suggested plugins@, select plugins to install. give user name, pass, name, email
+
+
+
+https://github.com/amolshete/reactjs-demo	

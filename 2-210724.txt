@@ -1,0 +1,76 @@
+21/07/24
+
+Waterfall model: Traditional SDLC Models
+Agile Methodology: New SDLC Model -> 12 principles from gathered 17 people
+	Individual and interactions
+	Working Software
+	Customer Collaboration
+	Responding to change
+Scrum Framework: Product goal -> sprint planning -> sprint goal -> daily scrum meeting -> increment -> scrum retrospect
+
+---------------------------------------------------
+
+Linux:
+
+Laptop -> ssh -> aws ec2 server
+login to aws ec2 from your own machine
+
+Server -> it is a machine which has some CPU, memory, perform some task.
+CPU is the server.
+
+#CREATE SERVER IN AWS EC2
+1. Name for the machine.
+2. Operating system -> Amazon Linux
+3. Instance type -> t2.micro -> 1vcpu, 1gb memory
+4. Key pair -> create key pair -> 
+5. Rest default settings
+6. Launch
+
+#LOGIN TO EC2 INSTANCE
+
+*Git Bash* (terminal tools for windows) -> communicate with the aws Linux server. (cmd -> wont work, putty -> too old)
+
+SSH -> cmd: ssh -i <filename.pem> ec2-user@Public IP
+
+cd Down press tab to auto complete.
+
+$whoami -> tells which user.
+$sudo su - root. su -> switch user, sudo -> privilege to some user. 
+$ls -> files or folder i have
+$pwd -> present working directory.
+$mkdir ->  Create folder. (win - folder, Linux - directory)
+$touch -> to create file.
+$cd .. -> come back one directory
+$cd /root -> switch to the directory.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+17 people came together client centric we should be ready for the change, 
+
+
+
+
+Agile -> Continuous change
+
+Delivery Manager

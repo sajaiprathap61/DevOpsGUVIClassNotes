@@ -1,0 +1,109 @@
+030824
+
+CROBJOB:
+
+We write script to automate certain process.
+
+# crontab -e -> opens a note pad.
+# crontab -l -> to know the exiting schedule.	
+
+cronjob consist of 5 things *****. -> minutes (0-59 seconds), hours (0-23 hours), day of the month (1-31 days), month (1-12 months), day of the week (0-7 days).
+
+day of the week - > 0, 7 is sunday
+1 ->monday
+2 ->tuesday
+3 ->wednesday
+4 ->thursday
+5 ->friday
+6 ->saturday
+
+* * * * * <script file path with file name> -> every minute the scrip runs
+
+0 9 * * * -> runs the script at 9 am every day
+30 9 * * * -> runs the script at 9:30 am every day
+0 * * * * -> runs the script every hour.
+0 9 5 5 * -> runs the script at 9 am 5th of may only.
+
+Web site -> cronjob scheduler
+
+
+ARCHIVING:
+
+bundling the file is archive
+
+tar -> tool to archive 
+
+# tar -cvf  dir1.tar dir1/ -> <name of new dir/file> <new path> -> c is create, f is file name.
+
+* BEST PREACTISE IS TO GIVE THE DIRECTORY NAME ALONE WITH THE FILENAME
+
+# tar -xvf <tar file name> -> x is extract
+
+# rm -rf <directory path> -> delete directory.
+
+ARCHIVE + COMPRESSION:
+
+tar.gz -> archive and compression.gz -> extension
+
+# tar -cvfz dir2.tar.gz dir2/ -> archive and compress the dir2.
+
+# tar -xvf dir2.tar.gz -> unarchive and uncompress the dir2.
+
+z is not required while unarchive and uncompress.
+
+COMPUTER NETWORKING:
+
+In laptop we have network card or NIC network interface card. which connects the ethernet cable.
+
+# ipconfig -> to open the IP details of the device.
+
+mac address -> for device identity(even fridge will have mac address)
+ip address -> for lan identity
+
+
+DNS server-> it converts the human readable domain to IP address. 
+
+each domain will have a separate IP address.
+
+it does not get the IP all the time. If it is being used previously it will be stored in the cache.
+
+Data is transferred using PACKETS.
+
+PACKETS  have src, dest and data.
+
+	source IP		destination IP
+	106.193.9.5 		5.5.5.5       and some data.
+
+
+ISP Router:
+
+This is from where the router get the internet connectivity.
+
+cable from the ISP is connected to the router.
+
+For example lets take a city. The ISP provider keeps the switch in the terrace of the house and from there the cable is being distributed to the other houses routers.
+
+
+router is the GATEWAY (in network terminology).
+
+
+
+LAN -> local address network.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

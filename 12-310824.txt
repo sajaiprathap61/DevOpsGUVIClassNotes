@@ -1,0 +1,6 @@
+12-31082024
+
+Git Hooks:
+	
+Git Stash:
+	It will store the work in temp memory

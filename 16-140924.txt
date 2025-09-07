@@ -1,0 +1,16 @@
+16-140924
+
+Private Docker Repository:
+Steps to push docker image to dicker hub repo:
+
+	1. docker login -> one time login.
+	2. docker tag <old name:v1.1> <new name:v1.1> -> to change the docker repo name
+	3. docker push <repo name>
+
+# docker run -d -p 8080:8080 -> can change the 1st port number but not the second one.
+
+Docker compose:
+
+	# docker compose up -> to build the docker compose file.
+	
+	

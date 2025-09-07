@@ -1,0 +1,47 @@
+14/07/24
+
+DevOps -> culture of best practice in which we will be taking the help of different tools to achieve automation. 
+
+Developer ->Source Code -> Git Hub -> Build -> Deploy -> maintenance
+
+Build -> convert the source code to executable code
+
+Stages to deploy the project -> Dev, stage (UT, QA), production, maintenance 
+
+SDLC -> Software development life cycle
+	Planning -> Project goal, Scope, Resource, TimeLine, Feasible.(DevOps - > Tools)  
+	Defining -> Document, Gathering requirement
+	Designing -> Blueprint. (Figma, Flowchart) (DevOps -> Diagram to show the process)
+	Building -> Coding Development, Developer, Business analytics ((Sn) DevOps -> CI/CD Workflow)
+	Testing -> Meet the requirement, Detect Bugs, Load Testing. (Quality Analyst) (Dev Sn -> include Test cases in CI/CD)
+	Deployment -> Production Deployment. (DevOps) (platform engineer)
+	Maintenance -> Monitoring. (SRE) (DevOps - > monitoring the app, creating the feedback loop) 
+
+Security -> java
+High Performance -> Golang
+POC -> Proof of concept
+SRE -> Sight Reliability Engineer
+Solution/DevOps architect -> Decides the size of machine or infra Structure
+Cloud Engineer -> 
+Cloud Developer -> Serverless architecture (Lambda, Functions) (Python) (If something is required server will be created after completed it will be deleted)
+DevOps -> CI/CD few things only known in cloud
+DevOps Cloud Engineer -> CI/CD + cloud Knowledge
+AWS -> S3
+Azure -> Blob
+
+1. Linux
+2. Networking Devices
+3. Bash Scripting
+4. Git & GitHub
+5. Build Tools (vary based on the language) (Java -> Maven, Python -> Pip, ReactJS -> npm)
+6. Docker -> Containerization
+7. Jenkins, Nexus (scripts, code)
+8. AWS Services
+9. Kubernetes
+10. Terraform -> infra creation tool. (IAC)
+11. Prometheus open Source -> Collect the matter...
+12. Grafana open source -> collected matter... show in Graph 
+13. Ansible -> Configuration management tool
+14. Cloud formation (only for AWS) = Terraform
+
+Create AWS Account watch video. Required for next class.

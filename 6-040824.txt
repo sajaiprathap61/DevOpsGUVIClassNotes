@@ -1,0 +1,76 @@
+040824
+
+IP Address Classes:
+
+Ranges:
+Class A ->  1 - 126
+Class B -> 128 - 191
+Class C -> 192 - 223
+Class D -> 224 - 239 (watching live matches)
+Class E -> 
+
+10.0.0.0/8 -> 8 is CIDR
+
+10 will remain constant.
+
+0 -> in binary 0000 0000
+
+10 	    .0.  0.  0/ 8
+(constant)  2^8 2^8 2^8 2^24
+
+*IP SUBNETTING*** 
+Ip Pool -> cutting the big IP to small small pieces IP is IP subnetting.
+
+10.0.0.0/24 -> if 24 cidr it is 2^8 which is 256 these are the available possibilities.
+10.0.0.0/16 -> 
+
+
+MICROSERVICES:
+
+old days we use monolithic
+modern one is microservices
+
+
+SSH -> port 22.
+http -> port 80
+https -> port 443
+
+*OSI Layers***
+
+7 Layers.
+
+3-way handshake
+
+
+USEFUL NETWORKING COMMANDS:
+
+# ipconfig -> gives the IP details of the device. (for cmd)
+# ifconfig -> in linux
+# ip address show ->  gives the ip details.
+# apt update -> use this command before installing any thing.
+# apt install net-tools -> install the net tools.
+
+* Loop back IP - do research.
+
+
+*Traceroute:
+
+It is to see where the fault is in the hob at or to trace the connection flow hobs.
+
+# traceroute <website> -> to trace the route line hobs.
+# ping <website> -> to see if all the packets sent is received back. ( to check the whether the connection is made or not)
+# nslookup <website> -> gives the IP details of the website.
+# dig <website> -> same as above.
+# arp -> gives the local hardware address/ mac address.
+# netstat -> all ports that we are listening.
+# netstat -tuln -> active ports we are listening to.
+# route -> 
+# top -> to see the task manager for Linux. the CPU details.
+
+
+
+
+
+
+
+

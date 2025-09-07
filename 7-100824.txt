@@ -1,0 +1,37 @@
+100824
+
+
+SSH: (IP Protocol for authentication)
+	* Port => 22
+	* SSH is kind of a Lock and key.
+	* we build a house for security we lock them with a key. Same goes for the Server connection with cloud.
+	* SSH has Public key and private key.
+	* public is lock and private is key.
+	* Public is stored inside the AWS.
+	* On laptop we download the private key.
+	* Cloud will always have the public key and local machine will have the private key.
+	# ssh-keygen => Generate a SSH key. (Locally)
+	* By default it will create .ssh folder inside the user and save the SSH (/c/users/sajai/.ssh/id_rsa) 
+	* If an old key is present it will be replaced by the new key.
+	* To change the key name provide the path/newname.pem while saving.
+	* Put some passPhrase while creating private key to increase the security.
+	* keyname.pub => public key (Samller in size)
+	* keyname.pem => private key (Little bigger in size)
+	* RSA Algorithm is used to generate the SSH.
+	* based on the public key cannot create the private key.
+	* It is created together. because of this it is secure.
+	* RSA => created by bits.
+	* ED25519 is more secure than RSA due to the more bits.
+	* The key pair shown while creating the instance in AWS is Public key which is stored in the AWS.
+	* We can also create and download the SSH public and private and store somewhere secure.
+	# ls -la => Shows the hidden directory.
+	* authorized_keys present inside the hiden dir in AWS which has the public key
+
+SCP: (Secure Copy) (safer way to copy file from one server to another)
+	* Combination of cp and ssh cmd.
+	* Cannot do the SCP operation if we don't have the other server private key.
+	# scp -I <keypair> <srcPath> <ec2-user@IP:destinationPath> => copy file from server to server.
+	* Most secure way is to use the private IP than public IP for file transfer.
+	
+	
+	

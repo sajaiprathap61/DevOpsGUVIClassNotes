@@ -1,0 +1,49 @@
+13-010924
+
+Container and Containerization:
+	* Docker is one tool that will convert the service to container.
+
+Kubernetes: 
+	* Orchestration
+	* It is a tool where we run the 
+
+Building Tools and Package Managers:
+	* Dev-> GitHub-> Build-> Artifact-> Deploy
+	* Build-> Compilation-> Download the dependency.
+	# apt-get update
+	# apt-get install npm
+	* Java -> Maven tool
+	* Python -> Pip tool
+	* JavaScript -> npm tool -> to download dependencies -> # npm install (downloads the npm dependencies) -> have to type this command in directory where the package.json is present.
+	* .net ->> msbuild tool
+	* go -> go, make tools
+	# npm run build (compile) -> to build the javascript project.
+	* Artifact -> the build form of the project.
+	* we will put on top of the server which runs for 24*7 -> (apache, nginx) are some of the servers we will use to put the server
+
+Java (Maven): 
+	* mvn -> maven
+	# apt-get update 
+	# apt-get install maven
+	# apt-get update && apt-get install maven -y 
+	# mvn --version
+	* In java pom.xml is where all the dependencies are present.
+	# mvn install -> download the dependencies + compile the project / -> if the dependencies is already downloaded it will skip the process and build.
+	* .jar is the artifact in java.
+	* java -jar <file name>
+
+Python: (pip)
+	* requirement.txt -> file has the dependencies.
+	* pip -> Is the package of python
+	# apt-get update
+	# apt-get install python3-pip
+	* python 2
+	* python 3
+	# pip3 install -r requirement.txt -> just download the dependencies no compilation is required.
+	* Interpret based language / compilation based language
+	# python3 <filename.py> -> run the application 
+	
+	* Nexus, J frog artifact tools
+
+
+	 

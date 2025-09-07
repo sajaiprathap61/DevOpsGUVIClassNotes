@@ -1,0 +1,93 @@
+8-110824
+
+Access Control List: Security Groups (What traffic is allowed)
+	* Inbound/Ingress
+	* Outbound/Egress
+	* Server is bounded by subnets.
+	* With in subnet we create multiple servers.
+	* NACL -> Network Access Control List
+	* In SG we don't bother about the Outbound traffic.
+	* But in NACL we care about the inbound and outbound
+	* 1st layer is NACL, 2nd layer is SG, then comes the server.
+	* We give priority for traffic in NACL. 1 takes the 1st priority
+
+SHELL SCRIPTING:
+	* shell is case sensitive.
+	* shell vs sh vs bash
+	* When we have a reputative task in such case we write scripting.
+	* Shell vs Bash:
+		* Shell is where you are typing your commands.
+		* Bourne Shell => developer => Stephen Bourne => for UNIX.
+		* sh is older version of bash.
+		* Unix default is sh
+		* Linux default is bash.
+		* shell, sh, bash, zsh => is available in mac. the commands we type is in these.
+		* Bash => Bourne again sh
+		* Shell is Command Line Interface
+	* Write and execute a simple script
+	# #!/bin/bash => 1st line in a script (bash)
+	# #!/bin/sh => sh -> shebang 
+	* The above line is Interpreter
+	* Interpreter => when ever you want to execute a command we tell that this is a tool u want to use.
+	* ./hello.sh => To execute the script.
+	# chmod +x hello.sh => short cut to provide the execute access for all.
+		#!bin/bash
+		mkdir /root/test-demo
+		mkdir /home/ubuntu/test-1
+		touch /home/ubuntu/test-1/file1.txt
+		echo "script execution is done"
+	* . means here ./ where the path is.
+	# a=10	
+	# echo$a
+	* $ is referring the value of a.
+	* The value of the variable is valid only with in the user session.
+	* The variable is being stored in the Buffer memory (Ram)
+	* RAM will clear the older memory.
+		#!/bin/bash
+		#variable declaration
+		name=sajai
+		age=30
+		
+		#use the variables
+		echo "I am $name"
+		echo "I am $age years old"
+	# export name=shenba
+	# export age=50
+	* here the Export exports the variables inserted into the child classes
+	^ User Input: read => reads the user input.
+		#!/bin/bash
+		# echo "Please mention what you like"
+		# read skill
+		# echo "I like $skill"
+	* The data type is dynamic in scripting. a=10 and a=sajai. data type changes based on the value.
+	# read -p 'USERNAME: ' USR => user name will be printed, USR will be read from the input user.
+	# read -sp 'PASSWORD: ' PASS => -s is suppress, will not be shown what we are typing
+		read -p 'USERNAME: ' USR
+		read -sp 'PASSWORD: ' PASS
+	^ Condition statement:
+		
+		#!/bin/bash
+		read -p "enter the number: " Number
+
+		if [ $Number -gt 100 ] 
+		then
+			echo $Number is greater than 100
+		elif [ $Number -eq 100 ]
+		then
+			echo $Number is 100
+		elif [ $Number -lt 100 ] 
+		then
+			echo $Number is less than 100
+		else 
+			echo "Please check your number"
+		fi
+	* Spacing is important here.*
+		
+	^ Operators:
+		-eq, -gt, -lt
+		
+		
+	
+		
+		
+ 

@@ -1,0 +1,36 @@
+19-280924
+
+Jenkins:
+	* Jenkins was build by java
+	# apt-get update
+	# apt-get install openjdk-11-jdk
+	* maven is required to build the java project, it is necessary one.
+	* /var/lib/Jenkins/workspace/<pipeline name>/<project name> -> path were all the things are being stored.
+	* To restart the Jenkins, in http give end point /restart
+	* service Jenkins stop
+	# service Jenkins start
+	* Freestyle project
+	* jobs
+
+	
+Jenkinsfile:
+
+	* 
+	* Two approaches:
+		* Scripted pipeline -> coding of the pipeline, Based on groovy language.
+		* Declarative pipeline-> People use this now a days.
+	* Declaration pipeline:
+		pipeline{
+			agent any
+			stages{
+				stage("Build"){
+					steps{
+						sh 'mvn install'
+						}
+					}
+				}
+
+			}	
+	
+	
+	
